@@ -1,0 +1,242 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 90px;
+  background: #f9f9f9;
+  color: #333;
+  width: 750px;
+  height: 995px;
+}
+
+.barra_lateral {
+  position: absolute;
+  width: 50px;
+  height: 995px;
+  color: white;
+  text-align: center;
+  font-size: 30px;
+  background-color: #538233;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  margin-left: -70px;
+}
+
+.barra_lateral h4 {
+  position: absolute;
+  left: -33px;
+  top: 40%;
+}
+
+.encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+}
+
+.encabezado img {
+  height: 150px;
+}
+
+.cotizacion .numero-contizacion {
+  margin-top: 0;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.cotizacion .direccion-cotizacion {
+  margin-top: 50px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.cliente {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin: 0;
+  padding: 0;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.cliente_informacion {
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  color: #013515;
+}
+
+.cliente_contacto_logo {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  color: #9f9f9f;
+}
+
+.cliente_contacto_logo p {
+  text-align: right;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.logo_contacto img {
+  max-height: 30px;
+  display: block;
+}
+
+.cliente h3,
+.cliente p {
+  margin: 0;
+  padding: 0;
+}
+
+.agradeciendo_servicio {
+  font-size: 11px;
+  font-weight: 600;
+  color: #001307;
+  text-align: justify;
+  margin-top: 20px;
+}
+
+.titulo-barra {
+  text-align: center;
+  font-weight: bold;
+  font-size: 18px;
+  color: #0a3d0a;
+  border-top: 3px solid #0a3d0a;
+  border-bottom: 3px solid #0a3d0a;
+  padding: 10px 0;
+  margin: 20px 0;
+}
+
+.titulo-propuesta {
+  text-align: center;
+  font-weight: bold;
+  color: #0a3d0a;
+  margin-bottom: 20px;
+}
+
+.cuerpo-de-propuesta-texto {
+  font-size: 12px;
+  font-weight: 500;
+  color: #001307;
+  text-align: justify;
+  margin-bottom: 20px;
+}
+
+.cuerpo-de-propuesta ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0 0 20px 0;
+}
+
+.cuerpo-de-propuesta ul li {
+  position: relative;
+  padding-left: 100px;
+  margin-bottom: 5px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #001307;
+}
+
+.cuerpo-de-propuesta ul li::before {
+  padding-left: 90px;
+  content: "-";
+  position: absolute;
+  left: 0;
+  color: #001307;
+}
+
+.equipos {
+  font-size: 12px;
+  font-weight: 500;
+  color: #001307;
+  text-align: justify;
+  margin-bottom: 20px;
+}
+
+.equipos p {
+  margin: 0;
+  padding: 0;
+}
+
+.titulo-propuesta-economica {
+  text-align: center;
+  font-weight: bold;
+  color: #0a3d0a;
+  margin-bottom: 20px;
+}
+
+.titulo-propuesta-economica-descripccion {
+  text-align: center;
+  font-weight: bold;
+  color: #0a3d0a;
+  margin-bottom: 20px;
+}
+
+table.cotizacion {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+}
+
+table.cotizacion th, 
+table.cotizacion td {
+  border: 1px solid #999;
+  padding: 8px;
+  vertical-align: top;
+}
+
+table.cotizacion thead {
+  background: #d9ead3; 
+}
+
+table.cotizacion th {
+  text-align: center;
+  font-weight: bold;
+}
+
+table.cotizacion td {
+  text-align: left;
+}
+
+table.cotizacion td:nth-child(1),
+table.cotizacion td:nth-child(4),
+table.cotizacion td:nth-child(5),
+table.cotizacion td:nth-child(6) {
+  text-align: center;
+}
+
+tfoot td {
+  border: none;
+  font-weight: bold;
+}
+
+.total-label {
+  text-align: right;
+  padding-right: 10px;
+}
+
+.total-price {
+  text-align: center;
+  border: 1px solid #999;
+}
+
+.letras {
+  text-align: right;
+  font-weight: normal;
+  font-style: italic;
+  font-size: 13px;
+  padding-top: 5px;
+}
+
+footer img{
+  text-align: center;
+  width: 650px;
+  padding: 1em;
+  align-items: center;
+  z-index: 1000;
+}

@@ -1,0 +1,176 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 90px;
+  background: #f9f9f9;
+  color: #333;
+  width: 750px;
+  height: 995px;
+}
+
+.barra_lateral {
+	position: absolute;
+	width: 50px;
+	height: 995px;
+	color: white;
+	text-align: center;
+	font-size: 30px;
+	background-color: #29334F;
+	writing-mode: vertical-rl;
+	transform: rotate(180deg);
+	margin-left: -70px;
+
+}
+
+.barra_lateral p {
+	position: absolute;
+	left: -22px;
+	top: 40%;
+}
+
+.encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+}
+
+.encabezado img {
+  height: 150px;
+}
+
+.cotizacion .numero-contizacion {
+  margin-top: 0;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.cotizacion .direccion-cotizacion {
+  margin-top: 50px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.cliente {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin: 0;
+  padding: 0;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.cliente_informacion {
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  color: #283890ff;
+}
+
+#razon_social {
+  font-size: 17px;
+}
+
+.cliente_contacto_logo {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  color: #9f9f9f;
+}
+
+.cliente_contacto_logo p {
+  text-align: right;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.logo_contacto img {
+  max-height: 30px;
+  display: block;
+}
+
+.cliente h3,
+.cliente p {
+  margin: 0;
+  padding: 0;
+}
+
+#contacto {
+  font-size: 18px;
+}
+
+section.servicio h1 {
+  margin-top: 40px;
+  font-size: 22px;
+  color: #002b5c;
+  text-align: center;
+  border-bottom: 3px solid #002b5c;
+  border-top: 3px solid	#002b5c;
+}
+
+section.servicio h2 {
+  font-size: 18px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table th, table td {
+  border: 1px solid black;
+  padding: 8px;
+  text-align: center;
+}
+
+table th {
+  background-color: #ABCBED;
+  color: #002b5c;
+}
+
+.precio-final {
+	text-align: right;
+	color: #002b5c;
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+footer {
+  margin-top: 60px;
+  font-size: 12px;
+  text-align: center;
+  color: #777;
+}
+
+footer img{
+  position: absolute;
+  bottom: -21.5%;
+  left: 7%;
+  text-align: center;
+  width: 650px;
+  padding: 1em;
+  align-items: center;
+  z-index: 1000;
+}
+
+.titulo-barra {
+  text-align: center;
+  font-weight: bold;
+  font-size: 20px;
+  color: #29334F;
+  border-top: 3px solid #29334F;
+  border-bottom: 3px solid #29334F;
+  padding: 10px 0;
+  margin: 20px 0;
+}
+
+.lista-normas {
+  margin-left: 40px;
+}
